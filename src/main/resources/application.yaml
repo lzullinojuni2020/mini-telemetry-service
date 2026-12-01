@@ -1,3 +1,7 @@
 spring:
   application:
     name: mini-telemetry-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/telemetry
+    username: telemetry
+    password: telemetry
